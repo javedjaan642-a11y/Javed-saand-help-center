@@ -1,192 +1,232 @@
 <!DOCTYPE html>
 <html lang="sd" dir="rtl">
 <head>
-
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 
 <meta name="google-site-verification" content="xVUkG1TxTWo6vwKe59dmtRtHnsV1GatqKzFV15vaG1Y">
 
-<meta name="description" content="Javed Saand Help Center - موبائل، Android، Facebook، YouTube، WhatsApp، AI ۽ Online Earning بابت سنڌي مدد.">
+<meta name="description" content="Javed Saand Help Center — سنڌي ۾ Android، Mobile، Internet، Facebook، YouTube، WhatsApp، AI، Online Earning ۽ Social Media بابت آسان مدد.">
 
 <title>Javed Saand Help Center</title>
 
 <style>
-
 *{box-sizing:border-box}
-
 body{
 margin:0;
 font-family:Arial,sans-serif;
-background:#f4f7fb;
+background:#f3f6f9;
 color:#17202a;
-line-height:1.8;
+line-height:1.8
 }
-
 header{
 background:linear-gradient(135deg,#075e54,#128c7e);
-color:white;
+color:#fff;
 text-align:center;
-padding:28px 15px;
+padding:28px 15px
 }
-
-header h1{
-margin:0;
-font-size:29px;
-}
-
-header p{
-margin:5px 0;
-}
-
-.container{
-max-width:1050px;
-margin:auto;
-padding:15px;
-}
-
+header h1{margin:0;font-size:29px}
+header p{margin:5px 0}
+.box{max-width:1100px;margin:auto;padding:15px}
 .search{
 width:100%;
 padding:15px;
 border:1px solid #ddd;
 border-radius:14px;
 font-size:17px;
-margin-bottom:18px;
+margin-bottom:18px
 }
-
 .grid{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-gap:12px;
+gap:12px
 }
-
 .card{
-background:white;
+background:#fff;
+padding:18px;
 border-radius:16px;
-padding:17px;
+box-shadow:0 2px 10px #0001;
 border:1px solid #e5e8eb;
-box-shadow:0 2px 9px #0001;
-cursor:pointer;
+cursor:pointer
 }
-
-.card h2{
-margin:0 0 5px;
-font-size:19px;
-}
-
-.card p{
-margin:0;
-color:#68727d;
-font-size:14px;
-}
-
-.topic{
+.card h2{font-size:19px;margin:0 0 5px}
+.card p{font-size:14px;color:#68727d;margin:0}
+.page{
 display:none;
-background:white;
-border-radius:16px;
+background:#fff;
 padding:20px;
-box-shadow:0 2px 9px #0001;
+border-radius:16px;
+box-shadow:0 2px 10px #0001
 }
-
 .back{
+border:0;
 background:#075e54;
 color:white;
-border:0;
-padding:10px 16px;
+padding:10px 17px;
 border-radius:10px;
-cursor:pointer;
+font-size:15px
 }
-
 details{
-background:#f8fafc;
-margin:10px 0;
+background:#f7f9fb;
 padding:12px;
-border-radius:10px;
+margin:10px 0;
+border-radius:10px
 }
-
-summary{
-cursor:pointer;
-font-weight:bold;
-}
-
-.ad{
-text-align:center;
-margin:20px 0;
-min-height:60px;
-}
-
+summary{font-weight:bold;cursor:pointer}
 .smart{
 display:block;
-background:#128c7e;
-color:white;
-text-decoration:none;
 text-align:center;
+text-decoration:none;
+background:#128c7e;
+color:#fff;
 padding:13px;
 border-radius:12px;
 margin:20px 0;
-font-weight:bold;
+font-weight:bold
 }
-
+.ad{
+text-align:center;
+margin:20px 0;
+min-height:60px
+}
 footer{
 text-align:center;
 padding:25px;
-color:#68727d;
+color:#68727d
 }
-
-.hide{
-display:none!important;
-}
-
+.hide{display:none!important}
 </style>
-
 </head>
 
 <body>
 
 <header>
-
 <h1>🌐 Javed Saand Help Center</h1>
-
-<p>
-موبائل ۽ آن لائن دنيا جا مسئلا ـ آسان سنڌي ۾ حل
-</p>
-
+<p>موبائل ۽ آن لائن دنيا جا مسئلا — آسان سنڌي ۾ حل</p>
 </header>
 
+<div class="box">
 
-<div class="container">
-
-<input
-id="search"
-class="search"
-type="search"
+<input id="search" class="search"
 placeholder="🔎 پنهنجو مسئلو لکو، مثال: فون ۾ سگنل ناهي">
 
+<div id="home" class="grid">
 
-<div id="home" class="grid"></div>
+<div class="card" onclick="openTopic('android')">
+<h2>📱 Android ۽ Mobile</h2>
+<p>فون، Battery، Storage، Apps ۽ Settings</p>
+</div>
+
+<div class="card" onclick="openTopic('signal')">
+<h2>📡 SIM ۽ Signal</h2>
+<p>Signal، SIM، 4G، 5G، Calls ۽ Data</p>
+</div>
+
+<div class="card" onclick="openTopic('internet')">
+<h2>🌐 Internet ۽ Wi-Fi</h2>
+<p>Wi-Fi، Hotspot ۽ Internet جا مسئلا</p>
+</div>
+
+<div class="card" onclick="openTopic('whatsapp')">
+<h2>💬 WhatsApp</h2>
+<p>Chat، Backup، Calls ۽ Security</p>
+</div>
+
+<div class="card" onclick="openTopic('facebook')">
+<h2>📘 Facebook</h2>
+<p>Account، Page، Reels ۽ Monetization</p>
+</div>
+
+<div class="card" onclick="openTopic('youtube')">
+<h2>▶️ YouTube</h2>
+<p>Channel، Shorts، Copyright ۽ Earning</p>
+</div>
+
+<div class="card" onclick="openTopic('tiktok')">
+<h2>🎵 TikTok</h2>
+<p>Account، Videos، Privacy ۽ Growth</p>
+</div>
+
+<div class="card" onclick="openTopic('instagram')">
+<h2>📸 Instagram</h2>
+<p>Reels، Account ۽ Security</p>
+</div>
+
+<div class="card" onclick="openTopic('ai')">
+<h2>🤖 AI Help</h2>
+<p>AI، ChatGPT، Prompts ۽ Online ڪم</p>
+</div>
+
+<div class="card" onclick="openTopic('earning')">
+<h2>💰 Online Earning</h2>
+<p>Website، Ads، Freelancing ۽ Online Work</p>
+</div>
+
+<div class="card" onclick="openTopic('freelance')">
+<h2>💼 Freelancing</h2>
+<p>Skills، Clients ۽ Portfolio</p>
+</div>
+
+<div class="card" onclick="openTopic('computer')">
+<h2>💻 Computer ۽ Laptop</h2>
+<p>Windows، Storage، Wi-Fi ۽ Printer</p>
+</div>
+
+<div class="card" onclick="openTopic('google')">
+<h2>🔎 Google ۽ SEO</h2>
+<p>Search، Indexing، Sitemap ۽ Website</p>
+</div>
+
+<div class="card" onclick="openTopic('security')">
+<h2>🛡️ Security ۽ Privacy</h2>
+<p>Password، 2FA، Phishing ۽ Scam</p>
+</div>
+
+<div class="card" onclick="openTopic('students')">
+<h2>🎓 Students Help</h2>
+<p>Study، AI، PDF ۽ Learning</p>
+</div>
+
+<div class="card" onclick="openTopic('jobs')">
+<h2>📄 Jobs ۽ CV</h2>
+<p>CV، Resume ۽ Online Forms</p>
+</div>
+
+<div class="card" onclick="openTopic('payment')">
+<h2>🏦 Online Payments</h2>
+<p>Payment Safety ۽ Digital Payments</p>
+</div>
+
+<div class="card" onclick="openTopic('shopping')">
+<h2>🛒 Online Shopping</h2>
+<p>Orders، Tracking، Returns ۽ Refund</p>
+</div>
+
+<div class="card" onclick="openTopic('scam')">
+<h2>🚨 Scam ۽ Fraud Help</h2>
+<p>Fake Jobs، Links ۽ Online Fraud</p>
+</div>
+
+</div>
 
 
-<div id="view" class="topic"></div>
+<div id="page" class="page"></div>
 
 
-<!-- ADSTERRA / EFFECTIVE CPM AD -->
-
+<!-- Adsterra Ad -->
 <div class="ad">
 
 <script async="async"
 data-cfasync="false"
-src="https://pl30750368.effectivecpmnetwork.com/b95aaa0c0671dea954f79a21e36ddf92/invoke.js">
-</script>
+src="https://pl30750368.effectivecpmnetwork.com/b95aaa0c0671dea954f79a21e36ddf92/invoke.js"></script>
 
 <div id="container-b95aaa0c0671dea954f79a21e36ddf92"></div>
 
 </div>
 
 
-<!-- SMARTLINK -->
-
-<a
-class="smart"
+<!-- Smartlink -->
+<a class="smart"
 href="https://www.effectivecpmnetwork.com/ni3yu2wcz?key=dee50166f675daaacbe4c3632a3143d2"
 target="_blank"
 rel="noopener noreferrer">
@@ -195,569 +235,411 @@ rel="noopener noreferrer">
 
 </a>
 
-
 </div>
 
 
 <footer>
-
-© Javed Saand Help Center
-
+© 2026 Javed Saand Help Center
 </footer>
 
 
 <script>
 
-const data=[
+const pages={
 
-{
-name:"📱 Android ۽ Mobile",
-desc:"فون، Battery، Storage، Apps، Display ۽ Settings",
+android:`
+<h2>📱 Android ۽ Mobile Help</h2>
 
-topics:[
+<details><summary>فون سست هلي ٿو</summary>
+فون Restart ڪريو، غيرضروري Apps بند ڪريو ۽ Storage خالي ڪريو.</details>
 
-["فون سست هلي ٿو",
-"غيرضروري Apps بند ڪريو، Storage خالي ڪريو، فون Restart ڪريو ۽ System Update چيڪ ڪريو."],
+<details><summary>فون Hang ٿئي ٿو</summary>
+Recent Apps بند ڪريو، Storage خالي ڪريو ۽ فون Restart ڪريو.</details>
 
-["فون Hang ٿئي ٿو",
-"Recent Apps بند ڪريو، ڪجهه Storage خالي ڪريو ۽ فون Restart ڪريو."],
+<details><summary>فون گرم ٿئي ٿو</summary>
+چارج دوران ڳرو استعمال نه ڪريو ۽ غيرضروري Apps بند ڪريو.</details>
 
-["فون گرم ٿئي ٿو",
-"چارج دوران ڳرو استعمال نه ڪريو ۽ غيرضروري Apps بند ڪريو."],
+<details><summary>Battery جلدي ختم ٿئي ٿي</summary>
+Brightness گهٽ ڪريو، غيرضروري Location ۽ Bluetooth بند ڪريو.</details>
 
-["Storage Full",
-"غيرضروري Videos، Downloads ۽ Files صاف ڪريو."],
+<details><summary>Storage Full</summary>
+غيرضروري Videos، Downloads ۽ Files صاف ڪريو.</details>
 
-["Battery جلدي ختم ٿئي ٿي",
-"Brightness گهٽ ڪريو، غيرضروري Location ۽ Bluetooth بند ڪريو."],
+<details><summary>Charging نٿي ٿئي</summary>
+Cable، Charger ۽ charging port چيڪ ڪريو.</details>
 
-["Charging نٿي ٿئي",
-"Cable، Charger ۽ charging port چيڪ ڪريو."],
+<details><summary>App ڪم نٿي ڪري</summary>
+App Update ڪريو، فون Restart ڪريو ۽ cache صاف ڪريو.</details>
 
-["App ڪم نٿي ڪري",
-"App Update ڪريو، فون Restart ڪريو ۽ ضرورت هجي ته cache صاف ڪريو."],
+<details><summary>Camera نٿي کلي</summary>
+Camera permission چيڪ ڪريو ۽ فون Restart ڪريو.</details>
 
-["Camera نٿي کلي",
-"Camera permission چيڪ ڪريو ۽ فون Restart ڪريو."],
+<details><summary>Speaker جو آواز ناهي</summary>
+Volume، Silent Mode ۽ Bluetooth چيڪ ڪريو.</details>
 
-["Speaker جو آواز ناهي",
-"Volume، Silent Mode ۽ Bluetooth چيڪ ڪريو."],
+<details><summary>Bluetooth connect نٿو ٿئي</summary>
+Bluetooth بند/آن ڪري device ٻيهر pair ڪريو.</details>
 
-["Bluetooth connect نٿو ٿئي",
-"Bluetooth بند/آن ڪريو ۽ device ٻيهر pair ڪريو."],
+<details><summary>Screenshot</summary>
+اڪثر Android فونن ۾ Power + Volume Down گڏ دٻايو ويندو آهي.</details>
 
-["Screenshot ڪيئن وٺجي؟",
-"اڪثر Android فونن ۾ Power + Volume Down گڏ دٻايو ويندو آهي."]
+<details><summary>فون Restart بار بار ٿئي ٿو</summary>
+Recent Apps ۽ Storage چيڪ ڪريو، پوءِ System Update ڏسو.</details>
 
-]
+<details><summary>App install نٿي ٿئي</summary>
+Storage، Internet ۽ Play Store کي چيڪ ڪريو.</details>
 
-},
+<details><summary>Play Store مسئلو</summary>
+Internet، Google Account ۽ Date/Time چيڪ ڪريو.</details>
 
+<details><summary>Touch ڪم نٿي ڪري</summary>
+Screen صاف ۽ خشڪ ڪريو ۽ فون Restart ڪريو.</details>
 
-{
-name:"📡 SIM، Signal ۽ Network",
-desc:"SIM، Signal، 4G، 5G، Calls، APN ۽ Mobile Data",
+<details><summary>Notifications نٿيون اچن</summary>
+App Notifications ۽ Battery Background Permission چيڪ ڪريو.</details>
 
-topics:[
+<details><summary>Dark Mode</summary>
+Settings ۾ Display يا Dark Mode وارو option ڳوليو.</details>
 
-["Signal ناهي",
-"Airplane Mode بند/آن ڪريو، فون Restart ڪريو ۽ SIM ٻيهر لڳايو."],
+<details><summary>Factory Reset</summary>
+Reset کان اڳ اهم Photos، Contacts ۽ Files جو Backup ضرور رکو.</details>
+`,
 
-["No Service",
-"SIM کي ٻئي فون ۾ آزمائي ڏسو ۽ ضرورت هجي ته Network provider سان رابطو ڪريو."],
+signal:`
+<h2>📡 SIM، Signal ۽ Network</h2>
 
-["SIM Detect نٿي ٿئي",
-"SIM صحيح لڳايو ۽ ٻي SIM سان test ڪريو."],
+<details><summary>Signal ناهي</summary>
+Airplane Mode بند/آن ڪريو، فون Restart ڪريو ۽ SIM ٻيهر لڳايو.</details>
 
-["4G/5G نٿو اچي",
-"Preferred Network Type چيڪ ڪريو ۽ ڏسو ته علائقي ۾ 4G/5G موجود آهي."],
+<details><summary>No Service</summary>
+SIM ٻئي فون ۾ آزمائي ڏسو ۽ Network provider سان رابطو ڪريو.</details>
 
-["Call connect نٿي ٿئي",
-"Signal، balance/package ۽ Network Mode چيڪ ڪريو."],
+<details><summary>SIM Detect نٿي ٿئي</summary>
+SIM صحيح لڳايو ۽ ٻي SIM سان test ڪريو.</details>
 
-["Call Drop ٿئي ٿي",
-"ٻئي هنڌ signal چيڪ ڪريو ۽ SIM ٻئي فون ۾ آزمائو."],
+<details><summary>4G نٿو اچي</summary>
+Preferred Network Type ۽ Mobile Data چيڪ ڪريو.</details>
 
-["Mobile Data نٿي هلي",
-"Mobile Data، صحيح SIM، package ۽ APN چيڪ ڪريو."]
+<details><summary>5G نٿو اچي</summary>
+فون، SIM، package ۽ علائقي ۾ 5G availability چيڪ ڪريو.</details>
 
-]
+<details><summary>Call نٿي لڳي</summary>
+Signal، balance/package ۽ Network Mode چيڪ ڪريو.</details>
 
-},
+<details><summary>Call Drop ٿئي ٿي</summary>
+ٻئي هنڌ signal چيڪ ڪريو.</details>
 
+<details><summary>Mobile Data نٿي هلي</summary>
+Mobile Data، صحيح SIM، package ۽ APN چيڪ ڪريو.</details>
 
-{
-name:"🌐 Internet ۽ Wi-Fi",
-desc:"Wi-Fi، Hotspot، Mobile Data ۽ Internet مسئلا",
+<details><summary>APN مسئلو</summary>
+پنهنجي Network Provider جو صحيح APN استعمال ڪريو.</details>
+`,
 
-topics:[
+internet:`
+<h2>🌐 Internet ۽ Wi-Fi Help</h2>
 
-["Wi-Fi connect نٿو ٿئي",
-"Wi-Fi بند/آن ڪريو، password چيڪ ڪريو ۽ router restart ڪريو."],
+<details><summary>Wi-Fi connect نٿو ٿئي</summary>
+Wi-Fi بند/آن ڪريو، password چيڪ ڪريو ۽ router restart ڪريو.</details>
 
-["Wi-Fi slow آهي",
-"Router جي ويجهو وڃو ۽ غيرضروري connected devices گهٽ ڪريو."],
+<details><summary>Wi-Fi slow آهي</summary>
+Router جي ويجهو وڃو ۽ غيرضروري devices disconnect ڪريو.</details>
 
-["Hotspot نٿو هلي",
-"Mobile Data آن ڪريو ۽ Hotspot settings چيڪ ڪريو."],
+<details><summary>Hotspot نٿو هلي</summary>
+Mobile Data آن ڪريو ۽ Hotspot settings چيڪ ڪريو.</details>
 
-["Internet slow آهي",
-"Background downloads بند ڪريو ۽ Internet ٻيهر connect ڪريو."],
+<details><summary>Internet slow آهي</summary>
+Background downloads بند ڪريو ۽ connection ٻيهر test ڪريو.</details>
 
-["Website نٿي کلي",
-"Browser refresh ڪريو، cache صاف ڪريو يا ٻيو browser آزمائو."]
+<details><summary>Website نٿي کلي</summary>
+Browser refresh ڪريو، cache صاف ڪريو يا ٻيو browser آزمائو.</details>
+`,
 
-]
+whatsapp:`
+<h2>💬 WhatsApp Help</h2>
 
-},
+<details><summary>Notification نٿي اچي</summary>
+Notifications ۽ Battery Background Permission آن ڪريو.</details>
 
+<details><summary>Backup</summary>
+WhatsApp Settings > Chats > Chat Backup ۾ Backup جا options ڏسو.</details>
 
-{
-name:"💬 WhatsApp",
-desc:"Chat، Backup، Calls، Privacy ۽ Security",
+<details><summary>Storage Full</summary>
+Manage Storage مان وڏيون غيرضروري files صاف ڪريو.</details>
 
-topics:[
+<details><summary>WhatsApp Security</summary>
+Two-step verification آن ڪريو ۽ OTP ڪنهن سان share نه ڪريو.</details>
 
-["WhatsApp Notification نٿي اچي",
-"Notifications آن ڪريو ۽ Battery restrictions چيڪ ڪريو."],
+<details><summary>WhatsApp Call مسئلو</summary>
+Internet connection ۽ microphone permission چيڪ ڪريو.</details>
+`,
 
-["WhatsApp Backup",
-"Settings > Chats > Chat backup مان backup جا options ڏسو."],
+facebook:`
+<h2>📘 Facebook Help</h2>
 
-["WhatsApp Storage Full",
-"Manage Storage مان غيرضروري media files صاف ڪريو."],
+<details><summary>Login مسئلو</summary>
+صحيح email/phone ۽ password استعمال ڪريو.</details>
 
-["WhatsApp Security",
-"Two-step verification آن ڪريو ۽ OTP ڪنهن سان share نه ڪريو."]
+<details><summary>Account بند آهي</summary>
+Facebook جا official recovery يا appeal options استعمال ڪريو.</details>
 
-]
+<details><summary>Security</summary>
+Two-factor authentication ۽ Login Alerts آن ڪريو.</details>
 
-},
+<details><summary>Reels</summary>
+Original video، صاف آواز ۽ واضح موضوع استعمال ڪريو.</details>
 
+<details><summary>Facebook Earning</summary>
+Professional Dashboard جي Monetization section ۾ eligibility چيڪ ڪريو.</details>
 
-{
-name:"📘 Facebook",
-desc:"Account، Page، Reels، Security ۽ Monetization",
+<details><summary>Page مسئلو</summary>
+Page Access، Roles ۽ Page Quality چيڪ ڪريو.</details>
+`,
 
-topics:[
+youtube:`
+<h2>▶️ YouTube Help</h2>
 
-["Facebook Login مسئلو",
-"صحيح email/phone ۽ password استعمال ڪريو."],
+<details><summary>Channel شروع ڪرڻ</summary>
+هڪ واضح موضوع چونڊيو ۽ مسلسل original content ٺاهيو.</details>
 
-["Facebook Account بند آهي",
-"Facebook جا official recovery يا appeal options استعمال ڪريو."],
+<details><summary>Shorts</summary>
+Vertical video، صاف آواز ۽ شروع ۾ مضبوط hook رکو.</details>
 
-["Facebook Security",
-"Two-factor authentication ۽ Login Alerts آن ڪريو."],
+<details><summary>Copyright</summary>
+بغير اجازت ٻين جو music يا video استعمال نه ڪريو.</details>
 
-["Facebook Reels",
-"Original video، صاف آواز، واضح موضوع ۽ مناسب caption استعمال ڪريو."],
+<details><summary>Monetization</summary>
+YouTube Studio جي Earn section ۾ eligibility چيڪ ڪريو.</details>
 
-["Facebook Earning",
-"Professional Dashboard جي Monetization section ۾ eligibility چيڪ ڪريو."]
+<details><summary>Views گهٽ آهن</summary>
+Title، Thumbnail، Topic ۽ Viewer Retention بهتر ڪريو.</details>
+`,
 
-]
+tiktok:`
+<h2>🎵 TikTok Help</h2>
 
-},
+<details><summary>Account Security</summary>
+Strong password ۽ Two-step verification استعمال ڪريو.</details>
 
+<details><summary>Views گهٽ</summary>
+واضح niche، سٺو hook ۽ original content ٺاهيو.</details>
 
-{
-name:"▶️ YouTube",
-desc:"Channel، Shorts، Copyright، SEO ۽ Monetization",
+<details><summary>Privacy</summary>
+Comments، Messages ۽ Downloads جون settings چيڪ ڪريو.</details>
+`,
 
-topics:[
+instagram:`
+<h2>📸 Instagram Help</h2>
 
-["YouTube Channel شروع ڪرڻ",
-"واضح موضوع چونڊيو ۽ مسلسل original content ٺاهيو."],
+<details><summary>Security</summary>
+Two-factor authentication آن ڪريو.</details>
 
-["YouTube Shorts",
-"Vertical video، صاف آواز ۽ شروع ۾ مضبوط hook رکو."],
+<details><summary>Reels</summary>
+Original ۽ صاف content ٺاهيو.</details>
 
-["Copyright",
-"بغير اجازت ٻين جو music يا video استعمال نه ڪريو."],
+<details><summary>Reach گهٽ</summary>
+Audience کي سمجهو ۽ consistent content ٺاهيو.</details>
+`,
 
-["YouTube Monetization",
-"YouTube Studio جي Earn section ۾ eligibility چيڪ ڪريو."],
+ai:`
+<h2>🤖 AI Help Center</h2>
 
-["Views گهٽ آهن",
-"Title، Thumbnail، Topic ۽ Viewer Retention بهتر ڪريو."]
+<details><summary>AI سان لکڻ</summary>
+مقصد، ٻولي، انداز ۽ length واضح ڪري prompt ڏيو.</details>
 
-]
+<details><summary>AI سان Script</summary>
+موضوع، audience ۽ duration ٻڌايو.</details>
 
-},
+<details><summary>AI سان Online ڪم</summary>
+Research، Translation، Ideas ۽ Planning لاءِ AI استعمال ڪريو.</details>
 
+<details><summary>AI Privacy</summary>
+OTP، Password ۽ Bank details AI ۾ نه ڏيو.</details>
+`,
 
-{
-name:"🎵 TikTok",
-desc:"Account، Videos، Privacy ۽ Growth",
+earning:`
+<h2>💰 Online Earning</h2>
 
-topics:[
+<details><summary>شروع ڪيئن ڪجي؟</summary>
+هڪ skill چونڊيو، portfolio ٺاهيو ۽ حقيقي client يا platform سان ڪم شروع ڪريو.</details>
 
-["TikTok Security",
-"Strong password ۽ Two-step verification استعمال ڪريو."],
+<details><summary>Website Earning</summary>
+Useful original content، visitors ۽ مناسب monetization method ضروري آهي.</details>
 
-["TikTok Views گهٽ",
-"هڪ واضح niche، سٺو hook ۽ original content رکڻ جي ڪوشش ڪريو."],
+<details><summary>Adsterra</summary>
+Ads کي platform جي rules مطابق استعمال ڪريو ۽ پنهنجي ads تي click نه ڪريو.</details>
 
-["TikTok Privacy",
-"Comments، Messages ۽ Downloads جون settings چيڪ ڪريو."]
+<details><summary>Smartlink</summary>
+Smartlink کي user جي مرضي سان click ڪرڻ لاءِ واضح button طور رکيو ويو آهي.</details>
 
-]
+<details><summary>Scam کان بچو</summary>
+اڳواٽ fee، OTP يا password گهرندڙ earning offers کان بچو.</details>
+`,
 
-},
+freelance:`
+<h2>💼 Freelancing</h2>
 
+<details><summary>شروع ڪرڻ</summary>
+Writing، Design، Video Editing يا Web skill سکيو.</details>
 
-{
-name:"📸 Instagram",
-desc:"Reels، Account، Privacy ۽ Security",
+<details><summary>Portfolio</summary>
+3 کان 5 بهترين sample works تيار ڪريو.</details>
 
-topics:[
+<details><summary>Client Scam</summary>
+مشڪوڪ client کي payment يا sensitive information نه ڏيو.</details>
+`,
 
-["Instagram Security",
-"Two-factor authentication آن ڪريو."],
+computer:`
+<h2>💻 Computer ۽ Laptop</h2>
 
-["Instagram Reels",
-"Original ۽ صاف content ٺاهيو."],
+<details><summary>Laptop Slow</summary>
+Startup Apps گهٽ ڪريو ۽ Storage خالي ڪريو.</details>
 
-["Instagram Reach گهٽ",
-"Audience کي سمجهو ۽ consistent content ٺاهيو."]
+<details><summary>Windows Update</summary>
+Windows Update مان updates چيڪ ڪريو.</details>
 
-]
+<details><summary>Printer</summary>
+Power، Cable/Wi-Fi ۽ Printer Driver چيڪ ڪريو.</details>
+`,
 
-},
+google:`
+<h2>🔎 Google ۽ SEO</h2>
 
+<details><summary>Website Google ۾ ڇو نٿي اچي؟</summary>
+Google کي website crawl ۽ index ڪرڻ ۾ وقت لڳي سگهي ٿو.</details>
 
-{
-name:"🤖 AI Help",
-desc:"AI، ChatGPT، Prompts، Writing ۽ Video",
+<details><summary>Sitemap</summary>
+Website جو sitemap Search Console ۾ submit ڪريو.</details>
 
-topics:[
+<details><summary>SEO</summary>
+صاف Title، Description، Headings ۽ Original Content رکو.</details>
+`,
 
-["AI سان لکڻ",
-"مقصد، ٻولي، انداز ۽ length واضح ڪري prompt ڏيو."],
+security:`
+<h2>🛡️ Security ۽ Privacy</h2>
 
-["AI سان Video Script",
-"موضوع، audience ۽ duration ٻڌايو."],
+<details><summary>Phishing</summary>
+مشڪوڪ links تي login نه ڪريو ۽ domain غور سان ڏسو.</details>
 
-["AI سان ڪم آسان ڪريو",
-"Research، Translation، Ideas ۽ Planning لاءِ AI استعمال ڪريو."],
+<details><summary>Strong Password</summary>
+هر اهم account لاءِ الڳ مضبوط password استعمال ڪريو.</details>
 
-["AI Privacy",
-"OTP، Password ۽ Bank details AI ۾ نه ڏيو."]
+<details><summary>2FA</summary>
+جيڪي services Two-factor Authentication ڏين ٿيون، ان کي آن ڪريو.</details>
 
-]
+<details><summary>OTP Safety</summary>
+OTP، PIN يا Recovery Code ڪنهن سان share نه ڪريو.</details>
+`,
 
-},
+students:`
+<h2>🎓 Students Help</h2>
 
+<details><summary>AI سان پڙهائي</summary>
+AI کان concept سمجھو ۽ پوءِ پنهنجي لفظن ۾ جواب تيار ڪريو.</details>
 
-{
-name:"💰 Online Earning",
-desc:"Website، Ads، Freelancing ۽ Online Work",
+<details><summary>PDF مسئلو</summary>
+File ٻيهر download ڪريو يا ٻيو PDF reader آزمائو.</details>
 
-topics:[
+<details><summary>Online Study</summary>
+معتبر educational sources استعمال ڪريو.</details>
+`,
 
-["Online Earning شروع ڪرڻ",
-"هڪ skill چونڊيو، portfolio ٺاهيو ۽ حقيقي client يا platform سان ڪم شروع ڪريو."],
+jobs:`
+<h2>📄 Jobs ۽ CV</h2>
 
-["Website Earning",
-"Useful original content ۽ visitors ضروري آهن."],
+<details><summary>CV ٺاهڻ</summary>
+Education، Skills، Experience ۽ Contact صاف ترتيب سان لکو.</details>
 
-["Adsterra",
-"Adsterra جي rules مطابق ads استعمال ڪريو ۽ پنهنجي ads تي click نه ڪريو."],
+<details><summary>Online Form</summary>
+Internet، Required Fields ۽ File Format چيڪ ڪريو.</details>
 
-["Smartlink",
-"Smartlink کي مناسب ۽ واضح user action سان استعمال ڪريو."],
+<details><summary>PDF</summary>
+حساس معلومات غيرضروري ماڻهن سان share نه ڪريو.</details>
+`,
 
-["Online Scam",
-"اڳواٽ fee، OTP يا password گهرندڙ earning offers کان بچو."]
+payment:`
+<h2>🏦 Online Payments</h2>
 
-]
+<details><summary>Payment Safety</summary>
+OTP، PIN ۽ Password ڪنهن سان share نه ڪريو.</details>
 
-},
+<details><summary>Payment مسئلو</summary>
+Transaction Status ۽ Official Support چيڪ ڪريو.</details>
 
+<details><summary>Fake Screenshot</summary>
+صرف screenshot تي ڀروسو نه ڪريو؛ account ۾ transaction verify ڪريو.</details>
+`,
 
-{
-name:"💼 Freelancing",
-desc:"Skills، Clients، Portfolio ۽ Online Work",
+shopping:`
+<h2>🛒 Online Shopping</h2>
 
-topics:[
+<details><summary>Fake Store</summary>
+Domain، Reviews، Contact Details ۽ Return Policy چيڪ ڪريو.</details>
 
-["Freelancing شروع ڪرڻ",
-"Writing، Design، Video Editing يا Web skill سکيو."],
+<details><summary>Tracking</summary>
+صرف official seller يا courier tracking استعمال ڪريو.</details>
 
-["Portfolio",
-"3 کان 5 بهترين sample works تيار ڪريو."],
+<details><summary>Refund</summary>
+Order Number ۽ Payment Proof محفوظ رکو.</details>
+`,
 
-["Client Scam",
-"مشڪوڪ client کي payment يا sensitive information نه ڏيو."]
+scam:`
+<h2>🚨 Scam ۽ Fraud Help</h2>
 
-]
+<details><summary>Fake Job</summary>
+اڳواٽ fee يا OTP گهرندڙ job کان پاسو ڪريو.</details>
 
-},
+<details><summary>Fake Investment</summary>
+Guaranteed profit يا جلدي double money جا دعوائون مشڪوڪ آهن.</details>
 
+<details><summary>Recovery Scam</summary>
+Account recovery لاءِ صرف official platform استعمال ڪريو.</details>
+`
 
-{
-name:"💻 Computer ۽ Laptop",
-desc:"Windows، Software، Storage، Wi-Fi ۽ Printer",
+};
 
-topics:[
 
-["Laptop Slow",
-"Startup Apps گهٽ ڪريو ۽ Storage خالي ڪريو."],
+function openTopic(id){
 
-["Windows Update",
-"Windows Update مان updates چيڪ ڪريو."],
+document.getElementById("home").classList.add("hide");
 
-["Printer Connect نٿو ٿئي",
-"Power، Cable/Wi-Fi ۽ Printer Driver چيڪ ڪريو."]
+const page=document.getElementById("page");
 
-]
+page.innerHTML=
+'<button class="back" onclick="goHome()">← واپس</button>'+
+pages[id];
 
-},
-
-
-{
-name:"🔎 Google ۽ SEO",
-desc:"Search، Indexing، Sitemap ۽ Website",
-
-topics:[
-
-["Website Google ۾ ڇو نٿي اچي؟",
-"Google کي website crawl ۽ index ڪرڻ ۾ وقت لڳي سگهي ٿو."],
-
-["Sitemap",
-"Website جو sitemap Search Console ۾ submit ڪريو."],
-
-["SEO Basics",
-"صاف Title، Description، Headings ۽ Original Content رکو."]
-
-]
-
-},
-
-
-{
-name:"🛡️ Security ۽ Privacy",
-desc:"Password، 2FA، Phishing ۽ Scam",
-
-topics:[
-
-["Phishing کان بچو",
-"مشڪوڪ links تي login نه ڪريو ۽ domain غور سان ڏسو."],
-
-["Strong Password",
-"هر اهم account لاءِ الڳ مضبوط password استعمال ڪريو."],
-
-["Two-factor Authentication",
-"جيڪي services 2FA ڏين ٿيون، ان کي آن ڪريو."],
-
-["OTP Safety",
-"OTP، PIN يا Recovery Code ڪنهن سان share نه ڪريو."]
-
-]
-
-},
-
-
-{
-name:"🎓 Students Help",
-desc:"Study، AI، PDF ۽ Online Learning",
-
-topics:[
-
-["AI سان پڙهائي",
-"AI کان concept سمجھو ۽ پوءِ پنهنجي لفظن ۾ جواب تيار ڪريو."],
-
-["PDF مسئلو",
-"File ٻيهر download ڪريو يا ٻيو PDF reader آزمائو."],
-
-["Online Study",
-"معتبر educational sources استعمال ڪريو."]
-
-]
-
-},
-
-
-{
-name:"📄 Jobs ۽ CV",
-desc:"CV، Resume، PDF ۽ Online Forms",
-
-topics:[
-
-["CV ٺاهڻ",
-"Education، Skills، Experience ۽ Contact صاف ترتيب سان لکو."],
-
-["Online Form مسئلو",
-"Internet، Required Fields ۽ File Format چيڪ ڪريو."],
-
-["PDF Share",
-"حساس معلومات غيرضروري ماڻهن سان share نه ڪريو."]
-
-]
-
-},
-
-
-{
-name:"🏦 Online Payments",
-desc:"Digital Payments ۽ Bank Safety",
-
-topics:[
-
-["Payment Safety",
-"OTP، PIN ۽ Password ڪنهن سان share نه ڪريو."],
-
-["Payment مسئلو",
-"Transaction Status ۽ Official Support چيڪ ڪريو."],
-
-["Fake Payment Screenshot",
-"صرف screenshot تي ڀروسو نه ڪريو؛ account ۾ transaction verify ڪريو."]
-
-]
-
-},
-
-
-{
-name:"🛒 Online Shopping",
-desc:"Orders، Tracking، Returns ۽ Refunds",
-
-topics:[
-
-["Fake Store",
-"Domain، Reviews، Contact Details ۽ Return Policy چيڪ ڪريو."],
-
-["Order Tracking",
-"صرف official seller يا courier tracking استعمال ڪريو."],
-
-["Refund",
-"Order Number ۽ Payment Proof محفوظ رکو."]
-
-]
-
-},
-
-
-{
-name:"🚨 Scam ۽ Fraud Help",
-desc:"Fake Jobs، Fake Links، Investment ۽ Account Scams",
-
-topics:[
-
-["Fake Job",
-"اڳواٽ fee يا OTP گهرندڙ job کان پاسو ڪريو."],
-
-["Fake Investment",
-"Guaranteed profit يا جلدي double money جا دعوائون مشڪوڪ آهن."],
-
-["Account Recovery Scam",
-"صرف official recovery استعمال ڪريو."]
-
-]
-
-}
-
-];
-
-
-const home=document.getElementById("home");
-const view=document.getElementById("view");
-const search=document.getElementById("search");
-
-
-function showHome(list=data){
-
-home.innerHTML="";
-
-list.forEach(cat=>{
-
-let box=document.createElement("div");
-
-box.className="card";
-
-box.innerHTML=
-"<h2>"+cat.name+"</h2>"+
-"<p>"+cat.desc+"</p>";
-
-box.onclick=()=>showCategory(cat);
-
-home.appendChild(box);
-
-});
-
-}
-
-
-function showCategory(cat){
-
-home.classList.add("hide");
-
-view.style.display="block";
-
-let html=
-'<button class="back" onclick="backHome()">← واپس</button>'+
-"<h2>"+cat.name+"</h2>"+
-"<p>"+cat.desc+"</p>";
-
-cat.topics.forEach(t=>{
-
-html+=
-"<details>"+
-"<summary>"+t[0]+"</summary>"+
-"<p>"+t[1]+"</p>"+
-"</details>";
-
-});
-
-view.innerHTML=html;
+page.style.display="block";
 
 window.scrollTo(0,0);
 
 }
 
 
-function backHome(){
+function goHome(){
 
-view.style.display="none";
+document.getElementById("page").style.display="none";
 
-home.classList.remove("hide");
-
-}
-
-
-search.addEventListener("input",function(){
-
-let q=this.value.trim().toLowerCase();
-
-if(!q){
-
-showHome();
-
-return;
+document.getElementById("home").classList.remove("hide");
 
 }
 
-let result=data.filter(cat=>{
 
-let text=cat.name+" "+cat.desc;
+document.getElementById("search").addEventListener("input",function(){
 
-cat.topics.forEach(t=>{
+const q=this.value.toLowerCase().trim();
 
-text+=" "+t[0]+" "+t[1];
+const cards=document.querySelectorAll(".card");
 
-});
+cards.forEach(card=>{
 
-return text.toLowerCase().includes(q);
-
-});
-
-showHome(result);
+card.style.display=
+!q || card.innerText.toLowerCase().includes(q)
+?"block":"none";
 
 });
 
-
-showHome();
+});
 
 </script>
 
